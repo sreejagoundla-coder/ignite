@@ -1,0 +1,116 @@
+{
+  "clients": [
+    {
+      "id": "acme-corp",
+      "company": "Acme Corp",
+      "contact": "Raj Khanna",
+      "designation": "Head of Operations",
+      "interactions": [
+        {
+          "meeting": 1, "date": "2024-03-01", "health_score": 72,
+          "deal_stage": "discovery",
+          "requirements_mentioned": ["ERP integration", "custom reporting"],
+          "blockers": ["budget approval pending"],
+          "competitors_mentioned": [],
+          "promises_made": ["send product brochure"],
+          "promises_fulfilled": true,
+          "budget_signals": ["budget under review"],
+          "stakeholders_identified": ["Raj Khanna - Head of Operations"]
+        },
+        {
+          "meeting": 2, "date": "2024-03-08", "health_score": 61,
+          "deal_stage": "evaluation",
+          "requirements_mentioned": ["SAP integration", "data export feature"],
+          "blockers": ["legal approval needed", "security audit requested"],
+          "competitors_mentioned": ["Salesforce"],
+          "promises_made": ["send security documentation"],
+          "promises_fulfilled": false,
+          "budget_signals": ["50k approved at operational level"],
+          "stakeholders_identified": ["Raj Khanna", "Legal team"]
+        },
+        {
+          "meeting": 3, "date": "2024-03-15", "health_score": 42,
+          "deal_stage": "evaluation",
+          "requirements_mentioned": ["SAP integration", "mobile access"],
+          "blockers": ["legal approval still pending", "security docs not received"],
+          "competitors_mentioned": ["Salesforce"],
+          "promises_made": ["schedule custom SAP demo"],
+          "promises_fulfilled": false,
+          "budget_signals": ["CTO may push for enterprise plan"],
+          "stakeholders_identified": ["CTO being looped in"]
+        }
+      ]
+    },
+    {
+      "id": "techflow",
+      "company": "TechFlow",
+      "contact": "Sneha Iyer",
+      "designation": "Product Manager",
+      "interactions": [
+        {
+          "meeting": 1, "date": "2024-03-05", "health_score": 80,
+          "deal_stage": "discovery",
+          "requirements_mentioned": ["API access", "team collaboration tools"],
+          "blockers": ["CTO not yet involved"],
+          "competitors_mentioned": [],
+          "promises_made": ["send API documentation"],
+          "promises_fulfilled": true,
+          "budget_signals": ["budget not discussed"],
+          "stakeholders_identified": ["Sneha Iyer - Product Manager"]
+        },
+        {
+          "meeting": 2, "date": "2024-03-12", "health_score": 67,
+          "deal_stage": "evaluation",
+          "requirements_mentioned": ["API access", "SSO integration", "analytics dashboard"],
+          "blockers": ["CTO approval required", "budget under review"],
+          "competitors_mentioned": ["Salesforce"],
+          "promises_made": ["send case study", "schedule CTO call"],
+          "promises_fulfilled": false,
+          "budget_signals": ["budget under review by finance"],
+          "stakeholders_identified": ["Sneha Iyer", "CTO - not yet in meeting"]
+        }
+      ]
+    },
+    {
+      "id": "globex",
+      "company": "Globex",
+      "contact": "Priya Mehta",
+      "designation": "CTO",
+      "interactions": [
+        {
+          "meeting": 1, "date": "2024-03-03", "health_score": 85,
+          "deal_stage": "discovery",
+          "requirements_mentioned": ["cloud deployment", "99.9% uptime SLA"],
+          "blockers": [],
+          "competitors_mentioned": [],
+          "promises_made": ["send SLA document"],
+          "promises_fulfilled": true,
+          "budget_signals": ["budget pre-approved"],
+          "stakeholders_identified": ["Priya Mehta - CTO"]
+        },
+        {
+          "meeting": 2, "date": "2024-03-10", "health_score": 90,
+          "deal_stage": "proposal",
+          "requirements_mentioned": ["cloud deployment", "data residency in India", "24x7 support"],
+          "blockers": [],
+          "competitors_mentioned": [],
+          "promises_made": ["send data residency compliance doc"],
+          "promises_fulfilled": true,
+          "budget_signals": ["80k budget confirmed"],
+          "stakeholders_identified": ["Priya Mehta - CTO", "Finance head"]
+        },
+        {
+          "meeting": 3, "date": "2024-03-17", "health_score": 91,
+          "deal_stage": "closing",
+          "requirements_mentioned": ["pricing confirmation", "implementation timeline"],
+          "blockers": [],
+          "competitors_mentioned": [],
+          "promises_made": ["send final proposal"],
+          "promises_fulfilled": true,
+          "budget_signals": ["80k confirmed ready to sign"],
+          "stakeholders_identified": ["Priya Mehta - CTO", "Board approval done"]
+        }
+      ]
+    }
+  ]
+}
